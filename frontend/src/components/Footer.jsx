@@ -52,7 +52,7 @@ export default function Footer() {
                             </li>
                             <li>
                                 <span className="block text-gray-500 text-xs">Phone</span>
-                                +91 79821 33795
+                                +91 99907 74414
                             </li>
                             <li>
                                 <span className="block text-gray-500 text-xs">Working Hours</span>

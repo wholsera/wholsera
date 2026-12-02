@@ -123,7 +123,7 @@ export default function WholseraHomepage() {
                                     </span>
                                 </Link>
                                 <a
-                                    href="tel:7982133795"
+                                    href="tel:9990774414"
                                     className="px-8 py-4 rounded-full font-bold text-sm sm:text-lg border-2 border-purple-500 hover:bg-purple-500/20 transition flex items-center gap-2 cursor-pointer"
                                 >
                                     <Phone size={20} />
